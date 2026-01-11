@@ -5,6 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Admin Dashboard</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
 </head>
 
 <body>
@@ -13,12 +16,12 @@
     <div class="page">
         <!-- Side Bar -->
          <aside class="sidebar">
-            <div class=" link logo">
+            <div class="link logo">
                 <img src="" alt="">
                 <p>Dashboard</p>
             </div>
 
-            <div class="link">
+            <div class="nav">
                 <!-- links1 -->
                  <div class="links">
                     <div class="link">
@@ -92,16 +95,19 @@
 
                <!-- Top Nav -->
 
-               <div class="top">
+               <header class="top">
                 <div class="top-nav">
                     <div class="search">
-                        <img src="images/search-icon.svg" class="link" alt="search icon">
+                        <!-- <img src="images/search-icon.svg" class="link" alt="search icon"> -->
+                     <span class="icon"></span>
                         <input type="text" name="" id="" class="input">
                     </div>
 
                     <div class="notify">
-                        <img src="images/notification.svg" alt="notification icon">
-                        <img src="images/person.svg" alt="User profile image">
+                        <!-- <img src="images/notification.svg" alt="notification icon"> -->
+                         <span class="icon notification"></span>
+                        <!-- <img src="images/person.svg" alt="User profile image"> -->
+                        <span class="icon person"></span>
                         <p class="username">Morgan Oakley</p>
                     </div>
 
@@ -113,14 +119,15 @@
                             <p class="salutation">Hi there,</p>
                             <p class="username">Morgan Oakley <span>(@morgan)</span></p>
                         </div>
-                        <div class="buttons">
+                       
+                    </div>
+                     <div class="buttons">
                             <button class="btn-primary">New</button>
                             <button class="btn-primary">Upload</button>
                             <button class="btn-primary">Share</button>
                         </div>
-                    </div>
                 </div>
-               </div>
+               </header>
 
 
 
