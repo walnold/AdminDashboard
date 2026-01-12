@@ -1,207 +1,287 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Admin Dashboard</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-</head>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
 
-<body>
-
-
+  <body>
     <div class="page">
-        <!-- Side Bar -->
-         <aside class="sidebar">
-            <div class="link logo">
-                <img src="" alt="">
-                <p>Dashboard</p>
+      <!-- Side Bar -->
+      <aside class="sidebar">
+        <div class="link logo">
+          <img src="" alt="" />
+          <p>Dashboard</p>
+        </div>
+
+        <div class="nav">
+          <!-- links1 -->
+          <div class="links">
+            <div class="link">
+              <img class="icon" src="images/home.svg" alt="" />
+              <span>Home</span>
             </div>
 
-            <div class="nav">
-                <!-- links1 -->
-                 <div class="links">
-                    <div class="link">
-                        <img class="icon" src="images/home.svg" alt="">
-                        <span>Home</span>
-                    </div>
-
-                      <div class="link">
-                        <img class="icon" src="images/profile.svg" alt="">
-                        <span>Profile</span>
-                    </div>
-
-                      <div class="link">
-                        <img class="icon" src="images/message.svg" alt="">
-                        <span>Messages</span>
-                    </div>
-
-
-                      <div class="link">
-                        <img class="icon" src="images/History.svg" alt="">
-                        <span>History</span>
-                    </div>
-
-
-                      <div class="link">
-                        <img class="icon" src="images/tasks.svg" alt="">
-                        <span>Tasks</span>
-                    </div>
-
-
-                      <div class="link">
-                        <img class="icon" src="images/community.svg" alt="">
-                        <span>Communities</span>
-                    </div>
-
-
-                   
-
-
-                     
-                 </div>
-             
-
-            <!-- links2 -->
-             <div class="links">
- <div class="link">
-                        <img class="icon" src="images/settings.svg" alt="">
-                        <span>Settings</span>
-                    </div>
-
-
-
-                      <div class="link">
-                        <img class="icon" src="images/support.svg" alt="">
-                        <span>Support</span>
-                    </div>
-
-
-
-                      <div class="link">
-                        <img class="icon" src="images/privacy.svg" alt="">
-                        <span>Privacy</span>
-                    </div>
-
-             </div>
+            <div class="link">
+              <img class="icon" src="images/profile.svg" alt="" />
+              <span>Profile</span>
             </div>
-         </aside>
 
+            <div class="link">
+              <img class="icon" src="images/message.svg" alt="" />
+              <span>Messages</span>
+            </div>
 
-         <main class="container">
+            <div class="link">
+              <img class="icon" src="images/History.svg" alt="" />
+              <span>History</span>
+            </div>
 
-               <!-- Top Nav -->
+            <div class="link">
+              <img class="icon" src="images/tasks.svg" alt="" />
+              <span>Tasks</span>
+            </div>
 
-               <header class="top">
-                <div class="top-nav">
-                    <div class="search">
-                        <!-- <img src="images/search-icon.svg" class="link" alt="search icon"> -->
-                     <span class="icon"></span>
-                        <input type="text" name="" id="" class="input">
-                    </div>
+            <div class="link">
+              <img class="icon" src="images/community.svg" alt="" />
+              <span>Communities</span>
+            </div>
+          </div>
 
-                    <div class="notify">
-                        <!-- <img src="images/notification.svg" alt="notification icon"> -->
-                         <span class="icon notification"></span>
-                        <!-- <img src="images/person.svg" alt="User profile image"> -->
-                        <span class="icon person"></span>
-                        <p class="username">Morgan Oakley</p>
-                    </div>
+          <!-- links2 -->
+          <div class="links">
+            <div class="link">
+              <img class="icon" src="images/settings.svg" alt="" />
+              <span>Settings</span>
+            </div>
 
-                </div>
-                <div class="bottom-nav">
-                    <div class="left">
-                        <img src="images/person.svg" alt="">
-                        <div class="salute">
-                            <p class="salutation">Hi there,</p>
-                            <p class="username">Morgan Oakley <span>(@morgan)</span></p>
-                        </div>
-                       
-                    </div>
-                     <div class="buttons">
-                            <button class="btn-primary">New</button>
-                            <button class="btn-primary">Upload</button>
-                            <button class="btn-primary">Share</button>
-                        </div>
-                </div>
-               </header>
+            <div class="link">
+              <img class="icon" src="images/support.svg" alt="" />
+              <span>Support</span>
+            </div>
 
+            <div class="link">
+              <img class="icon" src="images/privacy.svg" alt="" />
+              <span>Privacy</span>
+            </div>
+          </div>
+        </div>
+      </aside>
 
+      <main class="container">
+        <!-- Top Nav -->
+
+        <header class="top">
+          <div class="top-nav">
+            <div class="search">
+              <!-- <img src="images/search-icon.svg" class="link" alt="search icon"> -->
+              <span class="icon"></span>
+              <input type="text" name="" id="" class="input" />
+            </div>
+
+            <div class="notify">
+              <!-- <img src="images/notification.svg" alt="notification icon"> -->
+              <span class="icon notification"></span>
+              <!-- <img src="images/person.svg" alt="User profile image"> -->
+              <span class="icon person"></span>
+              <p class="username">Morgan Oakley</p>
+            </div>
+          </div>
+          <div class="bottom-nav">
+            <div class="left">
+              <img src="images/person.svg" alt="" />
+              <div class="salute">
+                <p class="salutation">Hi there,</p>
+                <p class="username">Morgan Oakley <span>(@morgan)</span></p>
+              </div>
+            </div>
+            <div class="buttons">
+              <button class="btn-primary">New</button>
+              <button class="btn-primary">Upload</button>
+              <button class="btn-primary">Share</button>
+            </div>
+          </div>
+        </header>
 
         <!-- content -->
-         <div class="content">
-            <div class="card-container">
-                <p class="header">Your Projecs</p>
-                <div class="cards"></div>
-            </div>
-            <div class="left-content">
-                <div class="announcements">
-                    <h3>Announcements</h3>
-                    <div class="notifications">
-                        <div class="notification">
-                            <h2>Site maintanance</h2>
-                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. 
-                                Obcaecati maiores labore veniam sequi corrupti 
-                                commodi hic eos asperiores provident nemo.</p>
-                        </div>
-                        <div class="notification">
-                            <h2>Community Share Day</h2>
-                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. 
-                                Obcaecati maiores labore veniam sequi corrupti 
-                                commodi hic eos asperiores provident nemo.</p>
-                        </div>
-                        <div class="notification">
-                            <h2>Uploded Privacy polcy</h2>
-                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. 
-                                Obcaecati maiores labore veniam sequi corrupti 
-                                commodi hic eos asperiores provident nemo.</p>
-                        </div>
-                    </div>
+        <div class="content">
+          <div class="card-container">
+            <p class="header">Your Projecs</p>
+            <div class="cards">
+              <div class="card">
+                <h3>Super Cool Project</h3>
+                <p>
+                  Lorem ipsum dolor, sit amet consectetur adipisicing elit. Rem
+                  itaque, consequatur delectus ipsa provident officia?
+                </p>
+
+                <div class="icons">
+                  <i class="fa fa-star" aria-hidden="true"></i>
+                  <i class="fa fa-eye" aria-hidden="true"></i>
+                  <i class="fa fa-share-alt" aria-hidden="true"></i>
                 </div>
-                <div class="trending">
-                    <h3>Trending</h3>
-                    <div class="trends">
-                        <div class="trend">
-                            <img src="" alt="">
-                            <div class="details">
-                                <p class="tag">@regan</p>
-                                <p class="tag-content">Wordls Peace order</p>
-                            </div>
-                        </div>
-                        <div class="trend">
-                            <img src="" alt="">
-                            <div class="details">
-                                <p class="tag">@regan</p>
-                                <p class="tag-content">Wordls Peace order</p>
-                            </div>
-                        </div>
-                        <div class="trend">
-                            <img src="" alt="">
-                            <div class="details">
-                                <p class="tag">@regan</p>
-                                <p class="tag-content">Wordls Peace order</p>
-                            </div>
-                        </div>
-                        <div class="trend">
-                            <img src="" alt="">
-                            <div class="details">
-                                <p class="tag">@regan</p>
-                                <p class="tag-content">Wordls Peace order</p>
-                            </div>
-                        </div>
-                    </div>
+              </div>
+              <div class="card">
+                <h3>Super Cool Project</h3>
+                <p>
+                  Lorem ipsum dolor, sit amet consectetur adipisicing elit. Rem
+                  itaque, consequatur delectus ipsa provident officia?
+                </p>
+
+                <div class="icons">
+                  <i class="fa fa-star" aria-hidden="true"></i>
+                  <i class="fa fa-eye" aria-hidden="true"></i>
+                  <i class="fa fa-share-alt" aria-hidden="true"></i>
                 </div>
+              </div>
+              <div class="card">
+                <h3>Super Cool Project</h3>
+                <p>
+                  Lorem ipsum dolor, sit amet consectetur adipisicing elit. Rem
+                  itaque, consequatur delectus ipsa provident officia?
+                </p>
+
+                <div class="icons">
+                  <i class="fa fa-star" aria-hidden="true"></i>
+                  <i class="fa fa-eye" aria-hidden="true"></i>
+                  <i class="fa fa-share-alt" aria-hidden="true"></i>
+                </div>
+              </div>
+              <div class="card">
+                <h3>Super Cool Project</h3>
+                <p>
+                  Lorem ipsum dolor, sit amet consectetur adipisicing elit. Rem
+                  itaque, consequatur delectus ipsa provident officia?
+                </p>
+
+                <div class="icons">
+                  <i class="fa fa-star" aria-hidden="true"></i>
+                  <i class="fa fa-eye" aria-hidden="true"></i>
+                  <i class="fa fa-share-alt" aria-hidden="true"></i>
+                </div>
+              </div>
+              <div class="card">
+                <h3>Super Cool Project</h3>
+                <p>
+                  Lorem ipsum dolor, sit amet consectetur adipisicing elit. Rem
+                  itaque, consequatur delectus ipsa provident officia?
+                </p>
+
+                <div class="icons">
+                  <i class="fa fa-star" aria-hidden="true"></i>
+                  <i class="fa fa-eye" aria-hidden="true"></i>
+                  <i class="fa fa-share-alt" aria-hidden="true"></i>
+                </div>
+              </div>
+              <div class="card">
+                <h3>Super Cool Project</h3>
+                <p>
+                  Lorem ipsum dolor, sit amet consectetur adipisicing elit. Rem
+                  itaque, consequatur delectus ipsa provident officia?
+                </p>
+
+                <div class="icons">
+                  <i class="fa fa-star" aria-hidden="true"></i>
+                  <i class="fa fa-eye" aria-hidden="true"></i>
+                  <i class="fa fa-share-alt" aria-hidden="true"></i>
+                </div>
+              </div>
+              <div class="card">
+                <h3>Super Cool Project</h3>
+                <p>
+                  Lorem ipsum dolor, sit amet consectetur adipisicing elit. Rem
+                  itaque, consequatur delectus ipsa provident officia?
+                </p>
+
+                <div class="icons">
+                  <i class="fa fa-star" aria-hidden="true"></i>
+                  <i class="fa fa-eye" aria-hidden="true"></i>
+                  <i class="fa fa-share-alt" aria-hidden="true"></i>
+                </div>
+              </div>
             </div>
-         </div>
-
-         </main>
-     
-
-
+          </div>
+          <div class="left-content">
+            <div class="announcements">
+              <h3>Announcements</h3>
+              <div class="notifications">
+                <div class="notification">
+                  <h2>Site maintanance</h2>
+                  <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                    Obcaecati maiores labore veniam sequi corrupti commodi hic
+                    eos asperiores provident nemo.
+                  </p>
+                </div>
+                <div class="notification">
+                  <h2>Community Share Day</h2>
+                  <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                    Obcaecati maiores labore veniam sequi corrupti commodi hic
+                    eos asperiores provident nemo.
+                  </p>
+                </div>
+                <div class="notification">
+                  <h2>Uploded Privacy polcy</h2>
+                  <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                    Obcaecati maiores labore veniam sequi corrupti commodi hic
+                    eos asperiores provident nemo.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="trending">
+              <h3>Trending</h3>
+              <div class="trends">
+                <div class="trend">
+                  <img src="" alt="" />
+                  <div class="details">
+                    <p class="tag">@regan</p>
+                    <p class="tag-content">Wordls Peace order</p>
+                  </div>
+                </div>
+                <div class="trend">
+                  <img src="" alt="" />
+                  <div class="details">
+                    <p class="tag">@regan</p>
+                    <p class="tag-content">Wordls Peace order</p>
+                  </div>
+                </div>
+                <div class="trend">
+                  <img src="" alt="" />
+                  <div class="details">
+                    <p class="tag">@regan</p>
+                    <p class="tag-content">Wordls Peace order</p>
+                  </div>
+                </div>
+                <div class="trend">
+                  <img src="" alt="" />
+                  <div class="details">
+                    <p class="tag">@regan</p>
+                    <p class="tag-content">Wordls Peace order</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
     </div>
-    
-</body>
+  </body>
 </html>
